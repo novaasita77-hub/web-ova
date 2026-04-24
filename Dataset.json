@@ -1,0 +1,62 @@
+[
+  {"pertanyaan": "jadwal kuliah kapan", "jawaban": "Kuliah dimulai pukul 08:00 WIB setiap Senin sampai Jumat."},
+  {"pertanyaan": "lab komputer dimana", "jawaban": "Lab komputer berada di Gedung B lantai 2."},
+  {"pertanyaan": "perpustakaan buka jam berapa", "jawaban": "Perpustakaan buka pukul 08:00 sampai 16:00 WIB."},
+  {"pertanyaan": "siapa ketua ukm", "jawaban": "Ketua UKM adalah orang hebat yang sedang menjalankan project ini 😎"},
+  {"pertanyaan": "ukt berapa", "jawaban": "Silakan cek bagian keuangan kampus untuk informasi UKT."},
+
+  {"pertanyaan": "dimana ruang dosen", "jawaban": "Ruang dosen berada di Gedung A lantai 1."},
+  {"pertanyaan": "kapan ujian dimulai", "jawaban": "Ujian biasanya dimulai pada akhir semester sesuai kalender akademik."},
+  {"pertanyaan": "cara daftar ukm", "jawaban": "Pendaftaran UKM dapat dilakukan melalui website kampus atau langsung ke sekretariat UKM."},
+  {"pertanyaan": "apakah ada wifi kampus", "jawaban": "Ya, tersedia wifi kampus yang dapat diakses oleh mahasiswa."},
+  {"pertanyaan": "dimana kantin kampus", "jawaban": "Kantin kampus berada di dekat Gedung C."},
+
+  {"pertanyaan": "jam operasional kampus", "jawaban": "Kampus buka dari pukul 07:00 sampai 17:00 WIB."},
+  {"pertanyaan": "bagaimana cara bayar ukt", "jawaban": "Pembayaran UKT dapat dilakukan melalui bank yang bekerja sama dengan kampus."},
+  {"pertanyaan": "apakah ada beasiswa", "jawaban": "Ya, kampus menyediakan berbagai program beasiswa untuk mahasiswa."},
+  {"pertanyaan": "dimana parkiran motor", "jawaban": "Parkiran motor tersedia di area depan kampus."},
+  {"pertanyaan": "dimana parkiran mobil", "jawaban": "Parkiran mobil berada di sisi barat kampus."},
+
+  {"pertanyaan": "siapa rektor kampus", "jawaban": "Informasi rektor dapat dilihat di website resmi kampus."},
+  {"pertanyaan": "dimana ruang kelas", "jawaban": "Ruang kelas tersebar di Gedung A, B, dan C."},
+  {"pertanyaan": "apakah ada asrama", "jawaban": "Ya, kampus menyediakan asrama untuk mahasiswa."},
+  {"pertanyaan": "bagaimana cara login elearning", "jawaban": "Login e-learning menggunakan NIM dan password yang diberikan kampus."},
+  {"pertanyaan": "dimana ruang administrasi", "jawaban": "Ruang administrasi berada di Gedung A lantai dasar."},
+
+  {"pertanyaan": "jam istirahat kampus", "jawaban": "Jam istirahat biasanya pukul 12:00 sampai 13:00 WIB."},
+  {"pertanyaan": "apakah ada kegiatan olahraga", "jawaban": "Ya, tersedia berbagai kegiatan olahraga melalui UKM."},
+  {"pertanyaan": "dimana lapangan olahraga", "jawaban": "Lapangan olahraga berada di belakang kampus."},
+  {"pertanyaan": "bagaimana cara pinjam buku", "jawaban": "Peminjaman buku dilakukan di perpustakaan dengan kartu mahasiswa."},
+  {"pertanyaan": "berapa lama pinjam buku", "jawaban": "Peminjaman buku biasanya selama 7 hari."},
+
+  {"pertanyaan": "apakah ada lab bahasa", "jawaban": "Ya, lab bahasa tersedia di Gedung D."},
+  {"pertanyaan": "dimana mushola kampus", "jawaban": "Mushola berada di dekat Gedung B."},
+  {"pertanyaan": "apakah ada bus kampus", "jawaban": "Saat ini kampus belum menyediakan bus kampus."},
+  {"pertanyaan": "bagaimana cara cetak kartu mahasiswa", "jawaban": "Cetak kartu mahasiswa dilakukan di bagian administrasi."},
+  {"pertanyaan": "apakah ada kegiatan seminar", "jawaban": "Ya, kampus sering mengadakan seminar dan workshop."},
+
+  {"pertanyaan": "dimana aula kampus", "jawaban": "Aula kampus berada di Gedung utama."},
+  {"pertanyaan": "apakah ada organisasi mahasiswa", "jawaban": "Ya, terdapat banyak organisasi mahasiswa di kampus."},
+  {"pertanyaan": "bagaimana cara ikut lomba", "jawaban": "Informasi lomba biasanya diumumkan melalui kampus atau UKM."},
+  {"pertanyaan": "apakah ada layanan kesehatan", "jawaban": "Ya, tersedia klinik kampus untuk mahasiswa."},
+  {"pertanyaan": "dimana klinik kampus", "jawaban": "Klinik kampus berada di dekat pintu masuk utama."},
+
+  {"pertanyaan": "apakah ada jurusan it", "jawaban": "Ya, kampus memiliki jurusan Teknologi Informasi."},
+  {"pertanyaan": "berapa lama masa studi", "jawaban": "Masa studi biasanya 4 tahun untuk program sarjana."},
+  {"pertanyaan": "apakah ada kelas malam", "jawaban": "Ya, tersedia kelas malam untuk beberapa program."},
+  {"pertanyaan": "dimana ruang seminar", "jawaban": "Ruang seminar berada di Gedung C lantai 3."},
+  {"pertanyaan": "apakah ada wifi gratis", "jawaban": "Ya, wifi kampus tersedia gratis untuk mahasiswa."},
+
+  {"pertanyaan": "bagaimana cara reset password", "jawaban": "Reset password dapat dilakukan melalui sistem IT kampus."},
+  {"pertanyaan": "dimana bagian keuangan", "jawaban": "Bagian keuangan berada di Gedung A lantai 1."},
+  {"pertanyaan": "apakah ada kegiatan seni", "jawaban": "Ya, tersedia UKM seni untuk mahasiswa."},
+  {"pertanyaan": "dimana studio musik", "jawaban": "Studio musik berada di Gedung D."},
+  {"pertanyaan": "apakah ada bimbingan karir", "jawaban": "Ya, kampus menyediakan layanan bimbingan karir."},
+
+  {"pertanyaan": "bagaimana cara magang", "jawaban": "Magang dapat diajukan melalui program studi masing-masing."},
+  {"pertanyaan": "apakah ada alumni center", "jawaban": "Ya, kampus memiliki pusat alumni."},
+  {"pertanyaan": "dimana pusat informasi", "jawaban": "Pusat informasi berada di lobby utama kampus."},
+  {"pertanyaan": "apakah ada kegiatan sosial", "jawaban": "Ya, terdapat kegiatan sosial yang diadakan oleh mahasiswa."},
+  {"pertanyaan": "bagaimana cara hubungi kampus", "jawaban": "Anda dapat menghubungi kampus melalui website resmi atau kontak yang tersedia."}
+]
+
